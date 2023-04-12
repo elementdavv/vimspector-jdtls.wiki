@@ -1,4 +1,4 @@
-## nvim-jdtls configuration file
+## nvim-jdtls configuration
 [java.lua](java.lua)
 Copy this file to nvim/ftplugin/.
 
