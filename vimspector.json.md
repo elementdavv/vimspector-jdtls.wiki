@@ -1,3 +1,4 @@
+vimspector.json
 ```
 {
   "configurations": {
