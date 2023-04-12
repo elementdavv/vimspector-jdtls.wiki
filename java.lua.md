@@ -17,7 +17,7 @@ local googlejavaformatjar = vimjava .. '/java-format/google-java-format.jar'
 local javaformatsettingsurl = vimjava .. "/java-format/eclipse-formatter.xml"
 local javadebugpluginjar = vimjava .. "/vimspector/gadgets/linux/vscode-java-debug/server/com.microsoft.java.debug.plugin-*.jar"
 local vscodejavatestjar = vimjava .. "/vscode-java-test/extension/server/*.jar"
-local javalspsh = vimjava .. '/java-lsp.sh'
+local javalspsh = vimjava .. '/java_lsp.sh'
 local jdtlsws = tmp .. "/.vim/jdtls/ws/"
 local jdtlslog = tmp .. '/jdtls.log'
 
