@@ -5,4 +5,3 @@
 
 ## vimspector configuration
 [vimspector.json](vimpsector.json)
-copy this file to java project root folder.
