@@ -1,4 +1,4 @@
-vimspector.json
+{java project}/vimspector.json
 ```
 {
   "configurations": {
