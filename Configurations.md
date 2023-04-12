@@ -1,6 +1,5 @@
 ## nvim-jdtls configuration file
 [java.lua](java.lua)
-
 Copy this file to nvim/ftplugin/.
 
 [java-lsp.sh](java-lsp.sh)
