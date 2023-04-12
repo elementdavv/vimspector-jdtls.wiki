@@ -1,1 +1,1 @@
-java.lua at ftplugin
+[ftplugin/java.lua](java.lua)
