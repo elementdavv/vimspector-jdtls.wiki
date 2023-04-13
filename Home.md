@@ -4,4 +4,4 @@
 [java_lsp.sh](java_lsp.sh)
 
 ## vimspector configuration
-[vimspector.json](vimpsector.json)
+[vimspector.json](vimspector.json)
