@@ -8,6 +8,6 @@
 
 ## init.vim
 ```
-// java hot code replace
+" java hot code replace
 let g:vimspector_java_hotcodereplace_mode = 'always'
 ```
